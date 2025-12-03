@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title>Meli Redirect</title>
+    <script>
+      window.onload = function () {
+        const query = window.location.search;
+        const redirectURL = "challengemeli://" + query;
+        window.location.href = redirectURL;
+      };
+    </script>
+  </head>
+  <body>
+    <h3>Redirecionando para o app…</h3>
+  </body>
+</html>
